@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --pitch:#C084FC;
+  --pitch-dark:#A855F7;
+  --accent:#FF4FA3;
+  --accent-2:#FF6FB5;
+  --lilac:#C084FC;
+  --violet:#A855F7;
+  --surface:#2A0A3B;
+  --surface-2:#3B1160;
+  --surface-3:#4A1480;
+  --line:#7E3FB5;
+  --text:#FFFFFF;
+  --muted:#FFD6EA;
+  --gold:#FF4FA3;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --surface:#22082F; --surface-2:#2A0A3B; --surface-3:#3B1160; --line:#6D28A8; }
+}
+*{ -webkit-tap-highlight-color: transparent; }
+body{ background:var(--surface); color:var(--text); font-family:'Barlow', system-ui, sans-serif; }
+.font-cond{ font-family:'Barlow Condensed','Barlow',sans-serif; }
+.pitch-lines{
+  background-image:
+    linear-gradient(rgba(192,132,252,.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(192,132,252,.10) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.no-scrollbar::-webkit-scrollbar{ display:none; }
+.no-scrollbar{ scrollbar-width:none; }
+input,select,textarea{ color-scheme: dark; }
