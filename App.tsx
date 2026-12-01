@@ -1,13 +1,13 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Home, Users, CalendarDays, BarChart3, Plus, Pencil, Trash2, MapPin, Clock, Trophy, Target, Sparkles, ChevronRight, Save, CircleDot, Heart, ListOrdered, Shield, Crown } from "lucide-react";
-import instagramLogoUrl from "container:///mnt/data/src/assets/92b8c2b727dc6b41-image_search_0_instagram_official_logo_app_icon.png";
-import tiktokLogoUrl from "container:///mnt/data/src/assets/2c6e33d09c1691be-image_search_1_tiktok_official_logo_app_icon.jpg";
-import stallonesUrl from "container:///mnt/data/src/assets/c2fe8a3842b13144-los_stallones.jpg";
-import jagermeisterUrl from "container:///mnt/data/src/assets/e64ef8ba93a09eda-jagermeister.jpg";
-import titaniUrl from "container:///mnt/data/src/assets/473d08423977f7ba-titani.jpg";
-import sobriUrl from "container:///mnt/data/src/assets/2395056cc52baf79-sobri.jpg";
-import eaglesUrl from "container:///mnt/data/src/assets/5bd91d20ff15d80e-eagles.jpg";
-import merliUrl from "container:///mnt/data/src/assets/c558b6aa5c64817c-merli.jpg";
+import instagramLogoUrl from "./assets/92b8c2b727dc6b41-image_search_0_instagram_official_logo_app_icon.png";
+import tiktokLogoUrl from "./assets/2c6e33d09c1691be-image_search_1_tiktok_official_logo_app_icon.jpg";
+import stallonesUrl from "./assets/c2fe8a3842b13144-los_stallones.jpg";
+import jagermeisterUrl from "./assets/e64ef8ba93a09eda-jagermeister.jpg";
+import titaniUrl from "./assets/473d08423977f7ba-titani.jpg";
+import sobriUrl from "./assets/2395056cc52baf79-sobri.jpg";
+import eaglesUrl from "./assets/5bd91d20ff15d80e-eagles.jpg";
+import merliUrl from "./assets/c558b6aa5c64817c-merli.jpg";
 
 type Role = "Portiere" | "Difensore" | "Terzino Destro" | "Terzino Sinistro" | "Ala Destra" | "Ala Sinistra" | "Centrocampista" | "Attaccante";
 type JerseyColor = "Rosa" | "Viola" | "Verde" | "Rosso" | "Blu" | "Giallo" | "Nero";
